@@ -1,16 +1,25 @@
-## Hi there 👋
+## Hey, I'm Etnik 👋
 
-<!--
-**etnikbabalija96-ui/etnikbabalija96-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build things that solve real problems — usually at the intersection of tech and small business.
 
-Here are some ideas to get you started:
+I come from operations (ran a McDonald's), not a CS degree. I taught myself to code because I got tired of having ideas and not being able to build them.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔨 What I'm working on
+
+- **[Marketing XR](https://marketing-xr.com)** — AR food previews for restaurants via QR code. No app needed.
+- **[AI Dashboard](https://etnik-ai-dashboard.streamlit.app)** — upload any CSV, get instant visual insights
+- **Restaurant Sales Analyzer** — terminal tool for restaurant revenue analysis + AI recommendations
+
+---
+
+### 🛠 Stack I use
+
+Python · Streamlit · Plotly · Pandas · Claude API · SQL
+
+---
+
+### 📬 Get in touch
+
+Always open to talk business, ideas, or collaboration → [marketing-xr.com](https://marketing-xr.com)
